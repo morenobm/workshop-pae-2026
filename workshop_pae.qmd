@@ -1,0 +1,206 @@
+---
+pagetitle: "Workshop PAE Bruna Marques Moreno"
+lang: pt-BR
+
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    width: 1280
+    height: 720
+    margin: 0.04
+    min-scale: 0.2
+    max-scale: 2.0
+    slide-number: c/t
+    show-slide-number: all
+    logo: "imagens/Logo Lab de Ciência de Dados-03.png"
+    include-after-body: logos.html
+    transition: fade
+    transition-speed: fast
+    background-transition: fade
+    progress: true
+    controls: true
+    hash: true
+    history: true
+    preview-links: auto
+    link-external-newwindow: true
+    incremental: false
+    smaller: false
+    center: false          # o centralizado é feito no custom.scss (título fixo + conteúdo centrado)
+    auto-stretch: false    # evita que o Quarto estique imagens e brigue com o CSS
+    code-line-numbers: false
+    code-copy: false
+    html-math-method: katex
+    embed-resources: false # troque para true se quiser enviar um único .html
+    multiplex: false
+    pdf-separate-fragments: false
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+## {.capa background-color="#ffffff" data-state="capa-ativa"}
+
+<div class="capa-topo">
+<img src="imagens/03-Esalq-Horizontal-Digital.png">
+<div class="capa-inst">
+Universidade de São Paulo<br>
+Escola Superior de Agricultura "Luiz de Queiroz"<br>
+Departamento de Genética<br>
+Programa de Pós-Graduação em Genética e Melhoramento de Plantas<br>
+Laboratório de Ciência de Dados para Melhoramento de Plantas
+</div>
+<img src="imagens/usp-logo-png-1.png">
+</div>
+
+<div class="capa-titulo">
+Metodologias Ativas e IA no Ensino de Melhoramento Genético
+</div>
+
+<div class="capa-autor">
+<b>Bruna Marques Moreno</b><br>
+<span style="font-size: .65em; color: #5c5c5c;">Doutoranda do PPG em Genética e Melhoramento de Plantas</span>
+</div>
+
+<div class="capa-rodape">
+Dezembro, 2026<br>
+Piracicaba/SP
+</div>
+
+## Disciplina
+
+::: {.texto}
+- LGN313 - Melhoramento Genético;
+  - Oferecida no 1° semestre;
+
+::: {.destaque}
+"Elucidar a importância do desenvolvimento de cultivares para o agronegócio e proporcionar a compreensão da base genética dos métodos de melhoramento"
+:::
+
+- Estimular lógica e visão sistêmica.
+:::
+
+## Motivações para aprimoramento
+
+::: {.texto}
+- Direcionada a alunos do 4º ano de Engenharia Agronômica;
+  - Resolução de problemas complexos;
+  - Grande parte das disciplinas já foram cursadas $\to$ background teórico agronômico.
+
+::: {.destaque}
+**Desafio**: participação ativa na construção de conteúdos densos em resolução prática de problemas.
+:::
+:::
+
+## Proposta de inovação {.divisoria background-color="#741821"}
+
+::: {.subtitulo}
+*Gallery walk* integrado ao *NotebookLM* 
+
+(atualmente chamado de Gemini Notebook)
+:::
+
+## Metodologia ativa: *Gallery walk*
+
+::: {.columns}
+::: {.column width="60%"}
+![](imagens/galery_walking.png)
+:::
+
+::: {.column width="40%"}
+![](imagens/gif_gallery.gif)
+:::
+:::
+
+## {background-image="imagens/gif_notebook.gif" background-size="cover" background-position="center"}
+
+## Grandes vantagens da ferramenta
+
+![](imagens/vantagens_gemini.png)
+
+## Etapas da Atividade
+
+![](imagens/etapas_atividade.png){width="300%"}
+
+---
+
+::: {.columns}
+::: {.column .etapa-col}
+![](imagens/etapa_1.png)
+:::
+
+::: {.column .etapa-resto}
+![](imagens/estudo de caso autogamas.png)
+:::
+:::
+
+---
+
+::: {.columns}
+::: {.column .etapa-col}
+![](imagens/etapa_2.png)
+:::
+
+::: {.column .etapa-resto}
+![](imagens/notebook_melhorista.png)
+:::
+:::
+
+---
+
+::: {.columns}
+::: {.column .etapa-col}
+![](imagens/etapa_3.png)
+:::
+
+::: {.column .etapa-resto}
+![](imagens/20260512_164122.jpg){.foto}
+:::
+:::
+
+---
+
+::: {.columns}
+::: {.column .etapa-col}
+![](imagens/etapa_4.png)
+:::
+
+::: {.column .etapa-resto}
+![](imagens/20260511_163708.jpg){.foto}
+:::
+
+::: {.column .etapa-resto}
+![](imagens/20260511_163930.jpg){.foto}
+:::
+:::
+
+## {background-image="imagens/poster_1.png" background-position="center"}
+
+## {background-image="imagens/poster_2.png" background-position="center"}
+
+## {background-image="imagens/poster_3.png" background-position="center"}
+
+## {background-image="imagens/poster_4.png" background-position="center"}
+
+## O que tiramos desta atividade
+
+::: {.texto}
+- Conhecimento consolidado = [**abstração em formato de esquema**]{.vinho}, desenho completo;
+- Divergências entre desenho e texto = [**memorização mecânica**]{.verde};
+- Quanto mais [**cores**]{.vinho}, mais fácil de **entender**.
+:::
+
+## Pontos de melhorias
+
+![](imagens/melhoria_futura.png)
+
+## {background-image="imagens/colab.gif" background-size="cover" background-position="center"}
+
+## {.divisoria background-color="#741821"}
+
+**Obrigada!**
+
+::: {.contato}
+Bruna Marques Moreno · PPG em Genética e Melhoramento de Plantas<br>
+bruna.marques.moreno@usp.br
+:::
